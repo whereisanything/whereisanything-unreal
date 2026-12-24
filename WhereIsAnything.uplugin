@@ -1,0 +1,15 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "0.1.0",
+  "FriendlyName": "Where Is Anything",
+  "Description": "Ask where anything is in plain words and get its position, outline or line: places, addresses, trails, lists.",
+  "Category": "Geospatial",
+  "CreatedBy": "Where Is Anything",
+  "CreatedByURL": "https://whereisanything.com",
+  "DocsURL": "https://whereisanything.com/docs",
+  "SupportURL": "https://whereisanything.com",
+  "CanContainContent": false,
+  "IsBetaVersion": true,
+  "Modules": [{ "Name": "WhereIsAnything", "Type": "Runtime", "LoadingPhase": "Default" }]
+}
