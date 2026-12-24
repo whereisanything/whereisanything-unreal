@@ -1,5 +1,7 @@
 # Where Is Anything for Unreal Engine
 
+> **Experimental.** This plugin has not been compiled in Unreal Engine yet. If you try it, please tell us what happens in an issue.
+
 Ask where anything is, in plain words, and get its position, outline or line: a place, an address, a trail, a list of shops. For Unreal Engine 5, in Blueprint and C++.
 
 ## Install
