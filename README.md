@@ -49,4 +49,4 @@ When a call fails, `Error` says why, `Status` is the HTTP status and `RetryAfter
 - Show the credit "© OpenStreetMap contributors" in your game.
 - Calls carry the user agent `whereisanything-unreal/<version>`.
 
-[API reference](https://whereisanything.com/docs) · [Terms](https://whereisanything.com/terms) · MIT licence
+[Guide](https://whereisanything.com/integrations/unreal) · [API reference](https://whereisanything.com/docs) · [Terms](https://whereisanything.com/terms) · MIT licence
